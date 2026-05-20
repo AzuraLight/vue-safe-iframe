@@ -1,0 +1,29 @@
+{
+  "name": "vue-safe-iframe",
+  "private": false,
+  "version": "0.1.0",
+  "description": "안전한 iframe 임베드 + 모달 셸 — Vue 3 + TypeScript",
+  "type": "module",
+  "main": "./src/lib/index.ts",
+  "types": "./src/lib/index.ts",
+  "exports": {
+    ".": "./src/lib/index.ts"
+  },
+  "files": ["src/lib"],
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.11",
+    "vue": "^3.4.27",
+    "vue-tsc": "^2.0.16"
+  }
+}
